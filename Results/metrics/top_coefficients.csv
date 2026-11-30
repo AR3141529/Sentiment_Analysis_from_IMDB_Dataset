@@ -1,0 +1,81 @@
+model,direction,rank,word,coefficient
+Lasso,positive,1,excellent,13.584740296651777
+Lasso,positive,2,great,11.306355238252891
+Lasso,positive,3,perfect,10.101362104824995
+Lasso,positive,4,amazing,9.873051100338452
+Lasso,positive,5,wonderfully,9.114222643344553
+Lasso,positive,6,best,8.988468582939696
+Lasso,positive,7,refreshing,8.924421586218859
+Lasso,positive,8,wonderful,8.725563839378589
+Lasso,positive,9,superb,8.516033824568106
+Lasso,positive,10,hilarious,8.415417833909412
+Lasso,positive,11,brilliant,8.03774503193468
+Lasso,positive,12,today,7.886702798830942
+Lasso,positive,13,gem,7.805424204551888
+Lasso,positive,14,underrated,7.747867742066042
+Lasso,positive,15,favorite,7.6829535082024085
+Lasso,positive,16,subtle,7.512062938896258
+Lasso,positive,17,enjoyable,7.378590469338991
+Lasso,positive,18,fantastic,7.185280605511283
+Lasso,positive,19,funniest,7.055727881816289
+Lasso,positive,20,enjoyed,6.902397873050529
+Lasso,negative,1,worst,-22.149509015419294
+Lasso,negative,2,waste,-19.004135516686844
+Lasso,negative,3,awful,-17.476585000997748
+Lasso,negative,4,boring,-13.93213111949365
+Lasso,negative,5,forgettable,-13.612138060970208
+Lasso,negative,6,poorly,-12.82952523263445
+Lasso,negative,7,disappointment,-12.718841745679033
+Lasso,negative,8,disappointing,-12.687547277568475
+Lasso,negative,9,fails,-12.375442946719346
+Lasso,negative,10,dull,-11.777334312907659
+Lasso,negative,11,horrible,-11.732187685269054
+Lasso,negative,12,bad,-11.584630507207587
+Lasso,negative,13,terrible,-11.165347513844873
+Lasso,negative,14,poor,-11.096651147207785
+Lasso,negative,15,lame,-10.736908452282576
+Lasso,negative,16,redeeming,-10.054965950595063
+Lasso,negative,17,pointless,-9.992403131775248
+Lasso,negative,18,worse,-9.931953911881973
+Lasso,negative,19,avoid,-9.4276157779676
+Lasso,negative,20,tedious,-9.264265936272052
+Elastic Net,positive,1,excellent,9.590844669181749
+Elastic Net,positive,2,great,9.459248011933804
+Elastic Net,positive,3,perfect,7.176042795614036
+Elastic Net,positive,4,best,6.887120677709302
+Elastic Net,positive,5,amazing,6.613598539614424
+Elastic Net,positive,6,wonderful,6.292627132423235
+Elastic Net,positive,7,today,5.744568487457568
+Elastic Net,positive,8,brilliant,5.666297717756312
+Elastic Net,positive,9,favorite,5.61064650539887
+Elastic Net,positive,10,hilarious,5.5625623917663845
+Elastic Net,positive,11,enjoyed,5.409903367571293
+Elastic Net,positive,12,superb,5.334328838670312
+Elastic Net,positive,13,highly,5.213509202630685
+Elastic Net,positive,14,loved,5.156757730765693
+Elastic Net,positive,15,enjoyable,5.081917149849743
+Elastic Net,positive,16,well,4.789188439957579
+Elastic Net,positive,17,definitely,4.67850682157097
+Elastic Net,positive,18,fantastic,4.560479688344381
+Elastic Net,positive,19,gem,4.4903334923626606
+Elastic Net,positive,20,fun,4.485273340402106
+Elastic Net,negative,1,worst,-13.566275789060189
+Elastic Net,negative,2,awful,-10.444567302586117
+Elastic Net,negative,3,waste,-10.253617923368878
+Elastic Net,negative,4,bad,-9.835921992180694
+Elastic Net,negative,5,boring,-9.73069286127846
+Elastic Net,negative,6,poor,-7.97059794759849
+Elastic Net,negative,7,terrible,-7.792184334767011
+Elastic Net,negative,8,worse,-7.035576024366829
+Elastic Net,negative,9,poorly,-7.025217805177329
+Elastic Net,negative,10,horrible,-6.998886232305818
+Elastic Net,negative,11,disappointing,-6.955656949010314
+Elastic Net,negative,12,dull,-6.9471150816125515
+Elastic Net,negative,13,disappointment,-6.57987138109087
+Elastic Net,negative,14,nothing,-6.461123127264123
+Elastic Net,negative,15,fails,-6.4124079925671
+Elastic Net,negative,16,lame,-6.033217554216724
+Elastic Net,negative,17,annoying,-5.692902888339325
+Elastic Net,negative,18,stupid,-5.619581718775831
+Elastic Net,negative,19,forgettable,-5.569695491194004
+Elastic Net,negative,20,save,-5.56902314036402

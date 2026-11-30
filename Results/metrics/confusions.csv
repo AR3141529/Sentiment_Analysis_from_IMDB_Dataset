@@ -1,0 +1,21 @@
+model,actual,predicted,count
+Logistic,0,0,3228
+Logistic,0,1,477
+Logistic,1,0,458
+Logistic,1,1,3274
+Ridge,0,0,3286
+Ridge,0,1,419
+Ridge,1,0,319
+Ridge,1,1,3413
+Lasso,0,0,3257
+Lasso,0,1,448
+Lasso,1,0,361
+Lasso,1,1,3371
+Elastic Net,0,0,3272
+Elastic Net,0,1,433
+Elastic Net,1,0,327
+Elastic Net,1,1,3405
+Selected sparse Lasso,0,0,3230
+Selected sparse Lasso,0,1,475
+Selected sparse Lasso,1,0,358
+Selected sparse Lasso,1,1,3374

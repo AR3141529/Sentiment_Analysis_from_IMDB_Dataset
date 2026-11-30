@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "73a235bc5fc4df57bb5d517afa480fe6bfd4e2afc25dc5e5867fc87f2d25614d",
+  "archive_member": "IMDB Dataset.csv",
+  "raw_rows": 50000,
+  "raw_columns": 2,
+  "raw_missing_review": 0,
+  "raw_missing_sentiment": 0,
+  "raw_duplicate_rows": 418,
+  "empty_after_cleaning": 0,
+  "raw_conflict_groups": 0,
+  "clean_conflict_groups": 0,
+  "clean_conflict_rows": 0,
+  "clean_duplicate_rows": 424,
+  "clean_rows": 49576,
+  "split_counts": {
+    "train": {
+      "negative": 17286,
+      "positive": 17417
+    },
+    "validation": {
+      "negative": 3704,
+      "positive": 3732
+    },
+    "test": {
+      "negative": 3705,
+      "positive": 3732
+    }
+  },
+  "split_disjoint": true,
+  "seed": 42,
+  "vocabulary_size": 20000,
+  "training_nonzeros": 4620797,
+  "training_density": 0.006657633345820246,
+  "empty_training_vectors": 0
+}

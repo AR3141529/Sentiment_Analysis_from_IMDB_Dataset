@@ -1,0 +1,13 @@
+{
+  "fit_ids": {
+    "Logistic": 0,
+    "Ridge": 4,
+    "Lasso": 34,
+    "Elastic Net": 54
+  },
+  "sparse_fit_id": 31,
+  "validation_cutoff": 0.8922323830016138,
+  "delta": 0.01,
+  "zero_tol": 1e-08,
+  "vocabulary_size": 20000
+}
